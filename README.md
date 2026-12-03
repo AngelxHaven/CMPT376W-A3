@@ -1,6 +1,7 @@
 # LogLens 
 
 LogLens is a local command line tool that counts records in a CSV based on their log level. 
+
 The input CSV is read and LogLens reports the number of records that match the specified log level. LogLens does not repair, rewrite or modify the provided file or any of your system files in any way.
 
 ## Features
