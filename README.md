@@ -25,7 +25,7 @@ Detailed installation instructions can be found in the [Installation Guide](docs
 ```bash
 python loglens.py --help
 ```
-
+You may need to use `py` or `python3` instead based on your OS.
 ## Usage
 
 LogLens accepts two command-line arguments:
