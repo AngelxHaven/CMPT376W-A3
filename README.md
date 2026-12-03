@@ -28,7 +28,7 @@ python loglens.py --help
 
 ## Usage
 
-LogLens accepts two command-line arguements:
+LogLens accepts two command-line arguments:
  - --file : This is a ***required*** argument that tells the program where the CSV you want read is.
  - --level : This is an ***optional*** argument that specifies which log level you want counted.
    - Omitting this argument counts all records.
