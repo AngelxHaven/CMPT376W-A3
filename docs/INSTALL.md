@@ -1,6 +1,6 @@
 # How to Install and Use LogLens
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+This guide explains how to download, set up and run LogLens. Some instructions may differ depending on your operating system.
 
 ## Requirements
 
