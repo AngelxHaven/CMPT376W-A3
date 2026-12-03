@@ -31,6 +31,7 @@ python loglens.py --help
 LogLens accepts two command-line arguments:
  - --file : This is a ***required*** argument that tells the program where the CSV you want read is.
  - --level : This is an ***optional*** argument that specifies which log level you want counted.
+   - Accepted arguments are `INFO`, `WARN`, `ERROR`, all uppercase. 
    - Omitting this argument counts all records.
 
 Here are some examples using the sample CSV provided.
